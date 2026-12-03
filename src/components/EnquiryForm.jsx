@@ -9,6 +9,49 @@ import {
   isSubmittingTooFast,
 } from "../utils/formSecurity.js";
 
+// Returns an error string, or null when the enquiry passes validation.
+function validateEnquiry(values, captchaToken, hasCaptcha) {
+  if (!values.name.trim() || !values.message.trim()) {
+    return "Please fill in your name and message.";
+  }
+  if (!isValidEmail(values.email)) {
+    return "Please enter a valid email address.";
+  }
+  if (hasCaptcha && !captchaToken) {
+    return "Please confirm you're not a robot.";
+  }
+  return null;
+}
+
+// Fire-and-forget email copy of the enquiry. Failures are logged but never
+// block the user — the WhatsApp handoff already succeeded at this point.
+function sendToWeb3Forms(values, captchaToken) {
+  const key = import.meta.env.VITE_WEB3FORMS_KEY;
+  if (!key) return;
+  fetch("https://api.web3forms.com/submit", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({
+      access_key: key,
+      name: values.name,
+      company: values.company,
+      email: values.email,
+      message: values.message,
+      botcheck: values.hp,
+      ...(captchaToken ? { "g-recaptcha-response": captchaToken } : {}),
+    }),
+  }).catch(() => {});
+}
+
+function buildWhatsAppText(values) {
+  return [
+    values.name && `Name: ${values.name}`,
+    values.company && `Company: ${values.company}`,
+    values.email && `Email: ${values.email}`,
+    values.message && `\nMessage:\n${values.message}`,
+  ].filter(Boolean).join("\n");
+}
+
 export default function EnquiryForm({
   title = "Product Enquiry",
   defaultMessage = "",
@@ -49,31 +92,18 @@ export default function EnquiryForm({
       setValues({ name: "", company: "", email: "", message: "", hp: "" });
       return;
     }
-    if (!values.name.trim() || !values.message.trim()) {
-      setError("Please fill in your name and message.");
-      return;
-    }
-    if (!isValidEmail(values.email)) {
-      setError("Please enter a valid email address.");
-      return;
-    }
     const captchaToken = recaptchaRef.current?.getValue();
-    if (siteKey && !captchaToken) {
-      setError("Please confirm you're not a robot.");
+    const validationError = validateEnquiry(values, captchaToken, Boolean(siteKey));
+    if (validationError) {
+      setError(validationError);
       return;
     }
 
-    const key = import.meta.env.VITE_WEB3FORMS_KEY;
     setSubmitting(true);
     showToast("Opening WhatsApp\u2026", "toast-sending", 0);
 
     try {
-      const text = [
-        values.name && `Name: ${values.name}`,
-        values.company && `Company: ${values.company}`,
-        values.email && `Email: ${values.email}`,
-        values.message && `\nMessage:\n${values.message}`,
-      ].filter(Boolean).join("\n");
+      const text = buildWhatsAppText(values);
 
       window.open(
         `https://wa.me/${COMPANY.whatsappNumber}?text=${encodeURIComponent(text)}`,
@@ -81,21 +111,7 @@ export default function EnquiryForm({
         "noopener,noreferrer"
       );
 
-      if (key) {
-        fetch("https://api.web3forms.com/submit", {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({
-            access_key: key,
-            name: values.name,
-            company: values.company,
-            email: values.email,
-            message: values.message,
-            botcheck: values.hp,
-            ...(captchaToken ? { "g-recaptcha-response": captchaToken } : {}),
-          }),
-        }).catch(() => {});
-      }
+      sendToWeb3Forms(values, captchaToken);
 
       showToast("WhatsApp opened \u2014 your message is ready to send.", "toast-success", 5000);
       setValues({ name: "", company: "", email: "", message: "", hp: "" });

@@ -344,7 +344,7 @@ export const BRANDS = [
     tagline: "Dependable, Safe, Reliable Protection",
     catalogueTitle: "Altech Circuit Protection & Distribution Catalogue",
     desc: "Altech supplies circuit protection and distribution equipment, including miniature circuit breakers, residual current devices, moulded case circuit breakers and distribution enclosures. Download the full Altech catalogue below, or contact A1 Electricals for pricing and availability.",
-    logo: null,
+    logo: "/images/brands/altech.png",
     catalogues: [
       {
         title: "Altech Product Catalogue",
@@ -373,7 +373,7 @@ export const BRANDS = [
     tagline: "LED Lighting for Homes, Retail, Offices & Hospitality",
     catalogueTitle: "Ecolink LED Lighting Product Catalogue",
     desc: "Ecolink offers a range of LED lighting products including back-lit panels and other luminaires for home, retail, office and hospitality applications. Download the full Ecolink catalogue below, or contact A1 Electricals for pricing and availability.",
-    logo: null,
+    logo: "/images/brands/ecolink.jpeg",
     catalogues: [
       {
         title: "Ecolink Product Catalogue",
@@ -1018,7 +1018,7 @@ export const BRANDS = [
     tagline: "High-Precision Motorized Voltage Regulators for Demanding Loads",
     catalogueTitle: "Servo Industrial Automatic Voltage Stabilizers Catalogue",
     desc: "Servo Automatic Voltage Regulators are heavy-duty, motorized voltage stabilizers designed to safeguard industrial machinery, medical equipment, printing presses, and commercial facilities against extreme voltage fluctuations. Featuring fast servo motor response, precision voltage correction (±1%), and robust overload protection, Servo stabilizers deliver steady, reliable power across unpredictable grids.",
-    logo: null,
+    logo: "/images/brands/servo.jpeg",
     highlights: [
       "Ultra-Precise Voltage Output Regulation (±1% Accuracy)",
       "High Overload Capacity & Built-in Automatic Bypass",
@@ -1231,7 +1231,7 @@ export const BRANDS = [
     catalogueTitle:
       "Masar Cable Trays, Ladders & Support Containment Catalogue",
     desc: "Masar is a premier manufacturer of heavy-duty industrial cable containment systems, specialising in hot-dip galvanised and pre-galvanised perforated cable trays, cable ladders, wire mesh baskets, and support channel unistrut accessories. Designed to support heavy power cabling across commercial complexes, industrial plants, and utility substations, Masar containment systems deliver high load-bearing capacity, superior corrosion protection, and fast, modular installation.",
-    logo: null,
+    logo: "/images/brands/masar.jpeg",
     highlights: [
       "Hot-Dip Galvanised (BS EN ISO 1461) & Pre-Galvanised Steel",
       "Heavy-Duty Perforated Trays, Cable Ladders & Wire Mesh Baskets",

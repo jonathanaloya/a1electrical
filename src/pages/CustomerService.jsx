@@ -1,22 +1,11 @@
 import { Link } from "react-router-dom";
 import { COMPANY } from "../data/company.js";
-import {
-  CtaStrip,
-  LogoRow,
-  SplitSection,
-  SplitList,
-} from "../components/Shared.jsx";
-import {
-  PeopleIcon,
-  TruckIcon,
-  CheckIcon,
-  ArrowIcon,
-} from "../components/icons.jsx";
+import { CtaStrip, SplitSection, SplitList } from "../components/Shared.jsx";
 
 export default function CustomerService() {
   return (
     <>
-      <section className="pdhero">
+      <section className="pdhero customer-service-hero">
         <img
           src="/images/customer-service.optimized.jpg"
           alt="Customer Service"
@@ -39,7 +28,7 @@ export default function CustomerService() {
       >
         <p>
           Our team has years of experience supplying electrical products to
-          homes, businesses and contractors across Kampala. We can assist you
+          homes, businesses and contractors country wide. We can assist you
           with:
         </p>
         <SplitList
@@ -81,22 +70,35 @@ export default function CustomerService() {
       <SplitSection
         media={
           <img
-            src="/images/wires-and-cables.webp"
-            alt="Leading manufacturers"
+            src="/images/image.png"
+            alt="Moulded case circuit breakers supplied by A1 Electricals"
             loading="lazy"
             decoding="async"
           />
         }
-        heading="Leading Manufacturers"
+        heading="After-Sales Support"
       >
         <p>
-          We only stock products from leading manufacturers like ABB, Siemens
-          and VAF Power, so you can be confident they have been manufactured
-          to the highest standards.
+          At A1 Electricals, our service continues after your purchase. We are
+          here to help you get the right value and dependable performance from
+          the electrical products we supply.
         </p>
         <p>
-          Whatever electrical products you're looking for, our genuine, branded
-          stock means quality is never the variable.
+          Our team can assist with product guidance, technical questions,
+          troubleshooting and warranty-related enquiries. When needed, we work
+          with our suppliers to help find a practical way forward.
+        </p>
+        <SplitList
+          items={[
+            "Product guidance and usage questions",
+            "Technical assistance and troubleshooting",
+            "Help with warranty-related enquiries",
+            "Follow-up support in coordination with our suppliers",
+          ]}
+        />
+        <p>
+          We value long-term customer relationships and aim to provide
+          responsive, professional support whenever you need us.
         </p>
       </SplitSection>
 
@@ -112,14 +114,30 @@ export default function CustomerService() {
               margin: "0 auto",
             }}
           >
-            <div className="eyebrow" style={{ color: "var(--copper)" }}>Get in touch</div>
+            <div className="eyebrow" style={{ color: "var(--copper)" }}>
+              Get in touch
+            </div>
             <div className="spec">
               <span className="k">Sales enquiries</span>
-              <span className="v"><a href={`mailto:${COMPANY.email}`} style={{ color: "var(--copper)" }}>{COMPANY.email}</a></span>
+              <span className="v">
+                <a
+                  href={`mailto:${COMPANY.email}`}
+                  style={{ color: "var(--copper)" }}
+                >
+                  {COMPANY.email}
+                </a>
+              </span>
             </div>
             <div className="spec">
               <span className="k">Phone</span>
-              <span className="v"><a href={`tel:${COMPANY.phoneRaw}`} style={{ color: "var(--copper)" }}>{COMPANY.phone}</a></span>
+              <span className="v">
+                <a
+                  href={`tel:${COMPANY.phoneRaw}`}
+                  style={{ color: "var(--copper)" }}
+                >
+                  {COMPANY.phone}
+                </a>
+              </span>
             </div>
             <div className="spec">
               <span className="k">Hours</span>

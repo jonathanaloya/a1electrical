@@ -262,12 +262,16 @@
   }
 
   .footer-logo {
-    height: 44px;
-    width: auto;
-    margin-bottom: 16px;
-    background: #fff;
-    padding: 8px 12px;
-    border-radius: var(--radius);
+    display: block;
+    width: min(100%, 280px);
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 18px;
+    border: 0;
+    outline: 0;
+    box-shadow: none;
+    background: transparent;
+    padding: 0;
   }
 
   nav.primary {
@@ -1100,7 +1104,7 @@
   }
 
   .logorow-section {
-    padding: 26px 0;
+    padding: 16px 0 8px;
     background: #ffffff;
     border-top: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
@@ -2283,21 +2287,58 @@
   }
 
   footer {
-    background: var(--ink);
-    color: var(--steel-on-dark);
-    padding: 56px 0 0;
+    background: #fcfcfc;
+    color: var(--steel);
+    padding: 8px 0 0;
+  }
+
+  .footer-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 22px;
+  }
+
+  .footer-details {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    row-gap: 14px;
+  }
+
+  .footer-details > div { min-width: 0; display: flex; align-items: baseline; gap: 12px; }
+  .footer-details .footer-address { justify-content: center; text-align: center; }
+  .footer-contact-email { justify-content: center; flex-wrap: wrap; gap: 0; }
+  .footer-phone,
+  .footer-email { display: flex; align-items: baseline; justify-content: center; gap: 12px; white-space: nowrap; }
+  .footer-separator { color: var(--steel); font-weight: 700; }
+  .footer-details address { font-style: normal; color: var(--ink); font-size: 14px; line-height: 1.65; font-weight: 700; }
+  .footer-details a { color: var(--ink); font-size: 15px; overflow-wrap: anywhere; font-weight: 700; }
+
+  .footer-details h4 {
+    margin: 0;
+    color: var(--copper-2);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 760px) {
+    .footer-details { row-gap: 12px; }
+    .footer-contact-email { gap: 0; }
   }
 
   .fgrid {
     display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr 1fr;
-    gap: 40px;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 32px;
     padding-bottom: 48px;
-    border-bottom: 1px solid var(--line-dark);
+    border-bottom: 1px solid var(--line);
   }
 
   footer h4 {
-    color: var(--paper);
+    color: var(--ink);
     font-size: 13px;
     font-family: var(--mono);
     text-transform: uppercase;
@@ -2311,14 +2352,14 @@
   }
 
   footer a:hover {
-    color: var(--amber);
+    color: var(--copper-2);
   }
 
   .fbottom {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 0;
+    padding: 14px 0;
     font-size: 12px;
     font-family: var(--mono);
     flex-wrap: wrap;
@@ -2332,7 +2373,7 @@
   }
 
   .footer-socials a {
-    color: var(--steel-on-dark);
+    color: var(--steel);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2340,7 +2381,7 @@
   }
 
   .footer-socials a:hover {
-    color: var(--amber);
+    color: var(--copper-2);
     transform: translateY(-2px);
   }
 
@@ -2528,6 +2569,28 @@
     object-position: center;
   }
 
+  .customer-service-hero {
+    height: clamp(440px, 52vw, 620px);
+    isolation: isolate;
+    background: var(--paper-2);
+  }
+  .customer-service-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -12px;
+    background: url("/images/customer-service.optimized.jpg") center / cover no-repeat;
+    filter: blur(14px) brightness(.72);
+    transform: scale(1.03);
+  }
+  .customer-service-hero img {
+    position: relative;
+    z-index: 0;
+    object-fit: contain;
+    object-position: center;
+  }
+  .customer-service-hero .pdhero-label { z-index: 1; }
+
   .pdhero .icon-fill {
     width: 100%;
     height: 100%;
@@ -2564,6 +2627,10 @@
       font-size: 20px;
       padding: 14px 42px 14px 20px;
     }
+  }
+
+  @media(max-width:600px) {
+    .customer-service-hero { height: 220px; }
   }
 
   .pdfeatures {
@@ -3155,7 +3222,8 @@
     }
 
     .fgrid {
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: minmax(0, 1.2fr) minmax(220px, .8fr);
+      gap: 32px;
     }
 
     .grid-2 {
@@ -3281,7 +3349,13 @@
 
     .fgrid {
       grid-template-columns: 1fr;
-      gap: 32px;
+      gap: 26px;
+    }
+
+    .footer-contact {
+      justify-self: stretch;
+      max-width: none;
+      min-height: 0;
     }
 
     .fbottom {

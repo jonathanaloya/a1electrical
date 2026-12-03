@@ -33,7 +33,7 @@ export function CtaStrip() {
   return (
     <div className="cta-strip">
       <div className="wrap">
-        <p>Get in touch with us today for more information:</p>
+        <p>Get in touch with us for more information:</p>
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
           <a
             href={COMPANY.whatsappUrl}
@@ -69,7 +69,12 @@ export function LogoRow() {
           aria-label="Scroll brands left"
           title="Scroll brands left"
         >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2.5"
+          >
             <polyline points="15 18 9 12 15 6" />
           </svg>
         </button>
@@ -84,7 +89,12 @@ export function LogoRow() {
                 className="logo-chip"
               >
                 {b.logo ? (
-                  <img src={b.logo} alt={`${b.name} logo`} loading="lazy" decoding="async" />
+                  <img
+                    src={b.logo}
+                    alt={`${b.name} logo`}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 ) : (
                   <div className="bmark">{b.init}</div>
                 )}
@@ -101,7 +111,12 @@ export function LogoRow() {
                 tabIndex={-1}
               >
                 {b.logo ? (
-                  <img src={b.logo} alt={`${b.name} logo`} loading="lazy" decoding="async" />
+                  <img
+                    src={b.logo}
+                    alt={`${b.name} logo`}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 ) : (
                   <div className="bmark">{b.init}</div>
                 )}
@@ -117,7 +132,12 @@ export function LogoRow() {
           aria-label="Scroll brands right"
           title="Scroll brands right"
         >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2.5"
+          >
             <polyline points="9 18 15 12 9 6" />
           </svg>
         </button>
