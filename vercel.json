@@ -34,13 +34,6 @@
       ]
     },
     {
-      "source": "/catalogues/(.*)",
-      "headers": [
-        { "key": "Content-Type", "value": "application/pdf" },
-        { "key": "Content-Disposition", "value": "inline" }
-      ]
-    },
-    {
       "source": "/((?!catalogues/).*)",
       "headers": [
         {
