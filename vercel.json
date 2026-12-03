@@ -41,7 +41,7 @@
       ]
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!catalogues/).*)",
       "headers": [
         {
           "key": "Content-Security-Policy",
