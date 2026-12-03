@@ -37,18 +37,18 @@ export default function HeroCarousel() {
   const slide = HERO_SLIDES[index];
 
   return (
-    <section className="hero">
-      <div className={`hero-media${slide.full ? " full" : slide.left ? " left" : ""}`}>
+    <section className="hero home-hero home-page-hero">
+      <div className="home-hero-frame">
         <img
-          className="heroshot"
+          className="home-hero-image"
           style={{ opacity: fading ? 0 : 1 }}
           src={slide.img}
-          alt="A1 Electricals"
+          alt={slide.imageAlt || slide.heading}
           fetchPriority="high"
           decoding="async"
         />
-        <div className="hero-diagonal" />
-        <div className="hero-content">
+        <div className="home-hero-image-shade" aria-hidden="true" />
+        <div className="home-hero-content">
           <div className="eyebrow" style={{ opacity: fading ? 0 : 1 }}>
             {slide.eyebrow}
           </div>
@@ -63,12 +63,18 @@ export default function HeroCarousel() {
           >
             {slide.btnText}
           </Link>
-          <div className="hero-dots">
+          <div
+            className="home-hero-dots"
+            aria-label="Choose a featured message"
+          >
             {HERO_SLIDES.map((_, i) => (
-              <span
+              <button
+                type="button"
                 key={i}
                 className={i === index ? "active" : ""}
                 onClick={() => handleDotClick(i)}
+                aria-label={`Show featured message ${i + 1}`}
+                aria-pressed={i === index}
               />
             ))}
           </div>

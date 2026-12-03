@@ -22,7 +22,7 @@ export const HERO_SLIDES = [
     lead: "Send us your requirements via WhatsApp, and we'll have your order prepared for quick collection or fast delivery across Kampala.",
     btnText: "Contact us",
     btnHref: "/contact",
-    img: "/images/hero3.optimized.jpg",
+    img: "/images/a1_lights_small.png",
     left: true,
   },
 ];

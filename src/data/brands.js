@@ -11,10 +11,26 @@ export const BRANDS = [
     desc: "ABB is a world-leading electrification leader offering dependable, precision-engineered electrical control solutions for residential, commercial and heavy industrial applications. The A1 Electricals ABB catalogue includes distribution boards, contactors, electronic overload relays, MCBs, MCCBs, ACBs, variable speed drives, motors, change-over switches and ATS assemblies — ensuring maximum safety, proven performance and long service life.",
     logo: "/images/brands/abb.jpeg",
     catalogues: [
-      { title: "ABB Automatic Transfer Switches (OMD200 / OMD300 / OMD800)", file: "/catalogues/abb-ats-omd-catalogue.pdf", pages: 23 },
-      { title: "ABB Inora Switches & Sockets", file: "/catalogues/abb-inora-catalogue.pdf", pages: 15 },
-      { title: "ABB Framia Switches & Sockets", file: "/catalogues/abb-framia-catalogue.pdf", pages: 30 },
-      { title: "ABB System pro E energy Primo Distribution Boards", file: "/catalogues/abb-system-pro-e-primo-catalogue.pdf", pages: 10 },
+      {
+        title: "ABB Automatic Transfer Switches (OMD200 / OMD300 / OMD800)",
+        file: "/catalogues/abb-ats-omd-catalogue.pdf",
+        pages: 23,
+      },
+      {
+        title: "ABB Inora Switches & Sockets",
+        file: "/catalogues/abb-inora-catalogue.pdf",
+        pages: 15,
+      },
+      {
+        title: "ABB Framia Switches & Sockets",
+        file: "/catalogues/abb-framia-catalogue.pdf",
+        pages: 30,
+      },
+      {
+        title: "ABB System pro E energy Primo Distribution Boards",
+        file: "/catalogues/abb-system-pro-e-primo-catalogue.pdf",
+        pages: 10,
+      },
     ],
     highlights: [
       "IEC 61439 Certified Low Voltage Systems",
@@ -221,12 +237,10 @@ export const BRANDS = [
     init: "PH",
     cat: "Light Fittings & Luminaires",
     tagline: "World Leader in Energy-Efficient LED & Architectural Lighting",
-    catalogueTitle: "Philips & Signify Commercial & Architectural Lighting Catalogue",
+    catalogueTitle:
+      "Philips & Signify Commercial & Architectural Lighting Catalogue",
     desc: "Philips & Signify Lighting deliver world-class, energy-efficient lighting solutions for commercial buildings, industrial warehouses, architectural spaces, and outdoor infrastructure. Sourced genuinely through A1 Electricals, the catalogue features long-life LED luminaires, slim panels, high-output floodlights, downlights, and smart lighting systems.",
     logo: "/images/brands/phillips.jpeg",
-    catalogues: [
-      { title: "Philips Professional Trade Lighting Catalogue 2024-2025", file: "/catalogues/philips-signify-trade-lighting-catalogue-2024-2025.pdf", pages: 49 },
-    ],
     highlights: [
       "High Luminous Efficacy (up to 140 lm/W)",
       "50,000+ Hour L70 Rated Lifetime",
@@ -332,7 +346,11 @@ export const BRANDS = [
     desc: "Altech supplies circuit protection and distribution equipment, including miniature circuit breakers, residual current devices, moulded case circuit breakers and distribution enclosures. Download the full Altech catalogue below, or contact A1 Electricals for pricing and availability.",
     logo: null,
     catalogues: [
-      { title: "Altech Product Catalogue", file: "/catalogues/altech-catalogue.pdf", pages: 26 },
+      {
+        title: "Altech Product Catalogue",
+        file: "/catalogues/altech-catalogue.pdf",
+        pages: 26,
+      },
     ],
     highlights: [
       "Circuit Breakers & Residual Current Protection",
@@ -357,7 +375,11 @@ export const BRANDS = [
     desc: "Ecolink offers a range of LED lighting products including back-lit panels and other luminaires for home, retail, office and hospitality applications. Download the full Ecolink catalogue below, or contact A1 Electricals for pricing and availability.",
     logo: null,
     catalogues: [
-      { title: "Ecolink Product Catalogue", file: "/catalogues/ecolink-catalogue.pdf", pages: 27 },
+      {
+        title: "Ecolink Product Catalogue",
+        file: "/catalogues/ecolink-catalogue.pdf",
+        pages: 27,
+      },
     ],
     highlights: [
       "Energy-Efficient LED Lighting",
@@ -377,7 +399,8 @@ export const BRANDS = [
     init: "VP",
     cat: "Wiring Accessories",
     tagline: "High-Performance Wiring Accessories, Earthing & Lighting",
-    catalogueTitle: "VAF Power Wiring Devices, Earthing & Distribution Catalogue",
+    catalogueTitle:
+      "VAF Power Wiring Devices, Earthing & Distribution Catalogue",
     desc: "VAF Power offers a complete catalogue of professional electrical products including designer switches, socket outlets, distribution boards, decorative lighting, and complete earthing and surge protection solutions. Built to East African and British Standards, VAF Power combines modern aesthetic styling with heavy-duty copper construction.",
     logo: "/images/brands/vaf-power.png",
     highlights: [
@@ -410,7 +433,7 @@ export const BRANDS = [
       },
       {
         name: "VAF Pure Electrolytic Copper Earth Rods & Clamps",
-        model: "5/8\" & 3/4\" Copperbond Rods",
+        model: '5/8" & 3/4" Copperbond Rods',
         cat: "Earthing Accessories",
         desc: "High-tensile carbon steel core earth rods molecularly bonded with 99.9% pure electrolytic copper for low-resistance earth grounding.",
         image: "/images/products/ground_testing.jpeg",
@@ -586,7 +609,8 @@ export const BRANDS = [
     name: "Orient Electric",
     init: "OE",
     cat: "Ventilation & Fans",
-    tagline: "Next-Gen Air Circulation, Energy-Saving Fans & Domestic Solutions",
+    tagline:
+      "Next-Gen Air Circulation, Energy-Saving Fans & Domestic Solutions",
     catalogueTitle: "Orient Electric Ventilation, Fans & Electricals Catalogue",
     desc: "Orient Electric delivers trusted air circulation and ventilation equipment engineered for tropical climates. The catalogue features high-efficiency ceiling fans, heavy-duty industrial wall and pedestal fans, exhaust louvers, and smart BLDC inverter motors designed for whisper-quiet operation, maximum airflow delivery, and outstanding energy savings.",
     logo: "/images/brands/orient_electric.jpg",
@@ -597,13 +621,13 @@ export const BRANDS = [
       "Supplied Complete with Genuine Regulators & Downrods",
     ],
     rangeItems: [
-      "High-Speed Commercial & Domestic Ceiling Fans (48\" / 56\")",
+      'High-Speed Commercial & Domestic Ceiling Fans (48" / 56")',
       "Industrial Heavy-Duty Wall Mount & Pedestal Fans",
       "High-Capacity Kitchen & Bathroom Exhaust Fans",
     ],
     products: [
       {
-        name: "Orient High-Speed Commercial Ceiling Fans (48\" / 56\")",
+        name: 'Orient High-Speed Commercial Ceiling Fans (48" / 56")',
         model: "Summer Pride & Summer Crown",
         cat: "Ceiling Fans",
         desc: "Heavy-duty 100% copper wound ceiling fans with double ball-bearing construction and aerodynamic aluminium blades for maximum air delivery.",
@@ -617,12 +641,12 @@ export const BRANDS = [
       },
       {
         name: "Orient Heavy-Duty Industrial Wall & Pedestal Fans",
-        model: "Tornado & Windstorm (18\" – 30\")",
+        model: 'Tornado & Windstorm (18" – 30")',
         cat: "Industrial Fans",
         desc: "High-velocity air circulation fans with 90° motorized oscillation and thermal overload protected motors for factories and workshops.",
         image: "/images/products/ventilation_fans.optimized.jpg",
         specs: [
-          ["Sizes", "18\", 24\", 30\" Heavy-Duty Fans"],
+          ["Sizes", '18", 24", 30" Heavy-Duty Fans'],
           ["Oscillation", "90° Motorized Wide Sweep"],
           ["Speed Control", "3-Speed Rotary with Thermal Fuse"],
           ["Guard", "Close-Mesh Finger-Proof Wire Guard"],
@@ -635,7 +659,7 @@ export const BRANDS = [
         desc: "Corrosion-proof ABS plastic exhaust fans with automatic gravity backdraft louvers and dynamically balanced whisper-quiet impellers.",
         image: "/images/products/ventilation_fans.optimized.jpg",
         specs: [
-          ["Sizes", "6\", 8\", 9\", 12\" Duct & Wall Models"],
+          ["Sizes", '6", 8", 9", 12" Duct & Wall Models'],
           ["Shutter", "Automatic Gravity Back-Draft Louvers"],
           ["Body", "Rust-Proof High-Impact ABS Housing"],
           ["Sound Level", "Whisper-Quiet Operation"],
@@ -908,7 +932,7 @@ export const BRANDS = [
       "Analogue Addressable Fire Alarm Panels & Repeater Boards",
       "Optical Smoke, Multi-Criteria & Heat Detectors",
       "Manual Break-Glass Call Points & Combined Sounder Beacons",
-      "Fire-Resistant Cables, Isolator Bases & Loop Modules"
+      "Fire-Resistant Cables, Isolator Bases & Loop Modules",
     ],
     products: [
       {
@@ -1097,7 +1121,8 @@ export const BRANDS = [
     init: "NC",
     cat: "Cables & Wires",
     tagline: "Heavy-Duty Armoured, Power & Building Installation Cables",
-    catalogueTitle: "Neelkanth Cable Heavy Duty Power, Armoured & Building Cable Catalogue",
+    catalogueTitle:
+      "Neelkanth Cable Heavy Duty Power, Armoured & Building Cable Catalogue",
     desc: "Neelkanth Cable produces high-conductivity copper and aluminium power cables manufactured to BS 5467, BS 6004, and UNBS standards. Sourced through A1 Electricals, the catalogue features single-core building wires, flexible multi-core cables, steel wire armoured (SWA) underground feeders, and complete cable gland and lug accessories for secure terminations.",
     logo: "/images/brands/neelkanth.png",
     highlights: [
@@ -1201,8 +1226,10 @@ export const BRANDS = [
     name: "Masar Cable Trays",
     init: "MC",
     cat: "Cable Trays & Trunking",
-    tagline: "Heavy-Duty Galvanised & Stainless Steel Cable Containment Solutions",
-    catalogueTitle: "Masar Cable Trays, Ladders & Support Containment Catalogue",
+    tagline:
+      "Heavy-Duty Galvanised & Stainless Steel Cable Containment Solutions",
+    catalogueTitle:
+      "Masar Cable Trays, Ladders & Support Containment Catalogue",
     desc: "Masar is a premier manufacturer of heavy-duty industrial cable containment systems, specialising in hot-dip galvanised and pre-galvanised perforated cable trays, cable ladders, wire mesh baskets, and support channel unistrut accessories. Designed to support heavy power cabling across commercial complexes, industrial plants, and utility substations, Masar containment systems deliver high load-bearing capacity, superior corrosion protection, and fast, modular installation.",
     logo: null,
     highlights: [
@@ -1307,7 +1334,7 @@ export const findBrand = (slug) =>
     (b) =>
       b.slug === slug ||
       (Array.isArray(b.aliases) && b.aliases.includes(slug)) ||
-      (b.name && b.name.toLowerCase() === (slug || "").toLowerCase())
+      (b.name && b.name.toLowerCase() === (slug || "").toLowerCase()),
   );
 
 export const PRODUCT_SUB_CATEGORIES = {
@@ -1995,7 +2022,10 @@ export const PRODUCT_SUB_CATEGORIES = {
 
 export function brandRangeItems(catOrBrand) {
   if (catOrBrand && typeof catOrBrand === "object") {
-    if (Array.isArray(catOrBrand.rangeItems) && catOrBrand.rangeItems.length > 0) {
+    if (
+      Array.isArray(catOrBrand.rangeItems) &&
+      catOrBrand.rangeItems.length > 0
+    ) {
       return catOrBrand.rangeItems;
     }
     if (catOrBrand.cat) {
@@ -2004,7 +2034,7 @@ export function brandRangeItems(catOrBrand) {
   }
 
   const brand = BRANDS.find(
-    (b) => b.slug === catOrBrand || b.name === catOrBrand
+    (b) => b.slug === catOrBrand || b.name === catOrBrand,
   );
   if (brand && Array.isArray(brand.rangeItems) && brand.rangeItems.length > 0) {
     return brand.rangeItems;
@@ -2109,7 +2139,7 @@ export function findBrandProduct(brandOrSlug, productSlug) {
         (p.slug && p.slug.toLowerCase() === target) ||
         slugify(p.name) === target ||
         slugify(p.model || "") === target ||
-        slugify(`${p.name}-${p.model || ""}`) === target
+        slugify(`${p.name}-${p.model || ""}`) === target,
     ) || null
   );
 }
