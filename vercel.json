@@ -3,7 +3,16 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/products", "destination": "/index.html" },
+    { "source": "/products/:slug", "destination": "/index.html" },
+    { "source": "/brands", "destination": "/index.html" },
+    { "source": "/brands/:slug", "destination": "/index.html" },
+    { "source": "/brands/:slug/:productSlug", "destination": "/index.html" },
+    { "source": "/customer-service", "destination": "/index.html" },
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/contact", "destination": "/index.html" },
+    { "source": "/privacy", "destination": "/index.html" }
   ],
   "headers": [
     {
