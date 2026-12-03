@@ -1,5 +1,10 @@
 import { Link } from "react-router-dom";
-import { CtaStrip, SplitList, SplitSection, Statement } from "../components/Shared.jsx";
+import {
+  CtaStrip,
+  SplitList,
+  SplitSection,
+  Statement,
+} from "../components/Shared.jsx";
 export default function About() {
   return (
     <>
@@ -38,6 +43,7 @@ export default function About() {
             "Advice on the right product for your project",
             "Bulk orders for contractors and businesses",
             "Delivery across Kampala and wider Uganda",
+            "After sales services",
           ]}
         />
       </SplitSection>
@@ -101,8 +107,8 @@ export default function About() {
       >
         <p>
           We only stock products from leading manufacturers like ABB, Siemens
-          and VAF Power, so you can be confident they have been manufactured
-          to the highest standards.
+          and VAF Power, so you can be confident they have been manufactured to
+          the highest standards.
         </p>
         <p>
           Whatever electrical products you're looking for, our genuine, branded
@@ -131,8 +137,8 @@ export default function About() {
         heading="Our Core Values"
       >
         <p>
-          Everything we do at A1 Electricals is guided by a simple set of
-          values that shape how we work with customers and suppliers alike:
+          Everything we do at A1 Electricals is guided by a simple set of values
+          that shape how we work with customers and suppliers alike:
         </p>
         <SplitList
           items={[
@@ -178,34 +184,56 @@ export default function About() {
         />
       </SplitSection>
 
-      <section style={{
-        position: 'relative',
-        minHeight: 240,
-        background: 'url(/images/products.jpeg) center/cover no-repeat',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        textAlign: 'center',
-        padding: '60px 24px',
-      }}>
-        <div style={{
-          position: 'absolute',
-          inset: 0,
-          background: 'rgba(0,0,0,0.55)',
-        }} />
-        <div style={{ position: 'relative', zIndex: 1, maxWidth: 800, color: '#fff' }}>
-          <div className="eyebrow" style={{ color: '#fff', opacity: 0.85 }}>Our commitment</div>
-          <h2 style={{ fontSize: 32, marginBottom: 16, color: '#fff' }}>Built on Trust, Backed by Quality</h2>
+      <section
+        style={{
+          position: "relative",
+          minHeight: 240,
+          background: "url(/images/products.jpeg) center/cover no-repeat",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          textAlign: "center",
+          padding: "60px 24px",
+        }}
+      >
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background: "rgba(0,0,0,0.55)",
+          }}
+        />
+        <div
+          style={{
+            position: "relative",
+            zIndex: 1,
+            maxWidth: 800,
+            color: "#fff",
+          }}
+        >
+          <div className="eyebrow" style={{ color: "#fff", opacity: 0.85 }}>
+            Our commitment
+          </div>
+          <h2 style={{ fontSize: 32, marginBottom: 16, color: "#fff" }}>
+            Built on Trust, Backed by Quality
+          </h2>
           <p style={{ fontSize: 16, lineHeight: 1.7, opacity: 0.95 }}>
-            From our Kampala showroom to sites across Uganda, A1 Electricals stands behind every product we supply with genuine brands, expert advice, and service that keeps customers coming back.
+            From our Kampala showroom to sites across Uganda, A1 Electricals
+            stands behind every product we supply with genuine brands, expert
+            advice, and service that keeps customers coming back.
           </p>
         </div>
       </section>
 
       <section className="tight">
-        <div className="wrap" style={{ maxWidth: 820, margin: "0 auto", textAlign: "center" }}>
+        <div
+          className="wrap"
+          style={{ maxWidth: 820, margin: "0 auto", textAlign: "center" }}
+        >
           <div className="eyebrow">Quality commitment</div>
-          <h2 style={{ marginBottom: 18 }}>Quality Is at the Heart of Everything We Do</h2>
+          <h2 style={{ marginBottom: 18 }}>
+            Quality Is at the Heart of Everything We Do
+          </h2>
           <p style={{ fontSize: "15.5px", lineHeight: 1.7 }}>
             We source products from reputable international manufacturers and
             ensure that every product supplied meets recognized safety and
@@ -243,10 +271,10 @@ export default function About() {
 
       <Statement heading="Our Commitment">
         <p>
-          At A1 Electricals Ltd, we believe electricity powers progress. We
-          are committed to supporting our customers with quality products,
-          technical expertise, and dependable service, helping build safe,
-          efficient, and sustainable electrical infrastructure across Uganda.
+          At A1 Electricals Ltd, we believe electricity powers progress. We are
+          committed to supporting our customers with quality products, technical
+          expertise, and dependable service, helping build safe, efficient, and
+          sustainable electrical infrastructure across Uganda.
         </p>
         <Link to="/contact" className="btn-outline-white">
           Contact Us

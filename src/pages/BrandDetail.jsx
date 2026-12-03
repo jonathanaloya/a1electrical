@@ -172,9 +172,7 @@ export default function BrandDetail() {
               <a
                 key={c.file}
                 href={c.file}
-                target="_blank"
-                rel="noopener noreferrer"
-                download
+                download={c.file.split("/").pop()}
                 className="brand-series-card"
                 style={{ textDecoration: "none", color: "inherit" }}
               >
