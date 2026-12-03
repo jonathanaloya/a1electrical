@@ -28,8 +28,7 @@
       "source": "/catalogues/(.*)",
       "headers": [
         { "key": "Content-Type", "value": "application/pdf" },
-        { "key": "Content-Disposition", "value": "attachment" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" }
+        { "key": "Content-Disposition", "value": "inline" }
       ]
     },
     {

@@ -8,16 +8,25 @@ import {
 export default function About() {
   return (
     <>
-      <section className="pdhero">
-        <img
-          src="/images/mccb.jpeg"
-          alt="About Us"
-          loading="eager"
-          fetchPriority="high"
-          decoding="async"
-        />
-        <div className="pdhero-label">About Us</div>
+      <section className="about-masthead">
+        <div className="about-masthead-copy">
+          <div className="eyebrow">A1 Electricals · Kampala, Uganda</div>
+          <h1>Powering the people who build Uganda.</h1>
+          <p>Independent thinking. Trusted global brands. Electrical solutions made accessible to the projects shaping our communities.</p>
+          <div className="about-masthead-note"><span>01 / OUR STORY</span><span>Supplying Uganda since 2006</span></div>
+        </div>
+        <div className="about-masthead-image">
+          <img src="/images/a1-storefront.webp" alt="A1 Electricals storefront in Kampala" loading="eager" fetchPriority="high" decoding="async" />
+          <span className="about-image-caption">KAMPALA · UGANDA</span>
+        </div>
+        <div className="about-masthead-mark" aria-hidden="true">A1</div>
       </section>
+      <div className="about-facts" aria-label="A1 Electricals at a glance">
+        <div><strong>2006</strong><span>Year established</span></div>
+        <div><strong>Kampala</strong><span>Our home base</span></div>
+        <div><strong>Uganda-wide</strong><span>Where we deliver</span></div>
+        <div><strong>Global</strong><span>Partners, local expertise</span></div>
+      </div>
       <SplitSection
         media={
           <img
@@ -113,6 +122,9 @@ export default function About() {
         <p>
           Whatever electrical products you're looking for, our genuine, branded
           stock means quality is never the variable.
+        </p>
+        <p>
+          At A1 Electricals, we take pride in being associated with global leaders. These partnerships enable us to bring world-class solutions and cutting-edge technologies to our market here in Uganda.
         </p>
         <SplitList
           items={[

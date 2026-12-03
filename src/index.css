@@ -1620,6 +1620,99 @@
     z-index: 1;
   }
 
+  /* About page: editorial company masthead */
+  .about-masthead {
+    min-height: 510px;
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 0.92fr;
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .about-masthead-copy {
+    align-self: center;
+    max-width: 720px;
+    padding: 76px max(48px, calc((100vw - 1180px) / 2));
+    padding-right: 56px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .about-masthead-copy .eyebrow { color: var(--amber); }
+  .about-masthead-copy .eyebrow::before { background: var(--amber); }
+  .about-masthead-copy h1 {
+    color: var(--paper);
+    max-width: 650px;
+    font-size: clamp(42px, 5.6vw, 76px);
+    line-height: 1.02;
+    letter-spacing: -0.045em;
+  }
+  .about-masthead-copy > p {
+    max-width: 500px;
+    color: rgba(245,245,241,.78);
+    margin-top: 22px;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .about-masthead-note {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    margin-top: 46px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(245,245,241,.24);
+    color: rgba(245,245,241,.74);
+    font-size: 12px;
+  }
+  .about-masthead-note span:first-child { color: var(--amber); letter-spacing: .12em; }
+  .about-masthead-image { min-height: 510px; position: relative; }
+  .about-masthead-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, var(--ink), transparent 28%), linear-gradient(0deg, rgba(20,20,20,.38), transparent 42%);
+  }
+  .about-masthead-image img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
+  .about-image-caption { position: absolute; z-index: 1; bottom: 26px; right: 32px; color: white; font-size: 11px; letter-spacing: .18em; }
+  .about-masthead-mark {
+    position: absolute;
+    z-index: 1;
+    right: 43%;
+    bottom: -112px;
+    font: 700 310px/.8 var(--disp);
+    letter-spacing: -.1em;
+    color: rgba(255,199,44,.07);
+    pointer-events: none;
+  }
+  .about-facts {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    background: var(--copper);
+    color: white;
+    padding: 24px max(32px, calc((100vw - 1180px) / 2));
+  }
+  .about-facts > div { padding: 4px 24px; border-right: 1px solid rgba(255,255,255,.3); display: flex; flex-direction: column; }
+  .about-facts > div:first-child { padding-left: 0; }
+  .about-facts > div:last-child { border: 0; }
+  .about-facts strong { font: 600 19px var(--disp); }
+  .about-facts span { margin-top: 3px; font-size: 12px; opacity: .84; }
+
+  @media (max-width: 760px) {
+    .about-masthead { grid-template-columns: 1fr; }
+    .about-masthead-copy { padding: 58px 28px 34px; }
+    .about-masthead-image { min-height: 290px; }
+    .about-masthead-image::after { background: linear-gradient(0deg, rgba(20,20,20,.38), transparent 50%); }
+    .about-masthead-mark { right: 8%; bottom: 185px; font-size: 210px; }
+    .about-masthead-note { margin-top: 30px; }
+    .about-facts { grid-template-columns: repeat(2,1fr); padding: 18px 20px; }
+    .about-facts > div { padding: 12px 16px; border-bottom: 1px solid rgba(255,255,255,.3); }
+    .about-facts > div:first-child { padding-left: 16px; }
+    .about-facts > div:nth-child(2) { border-right: 0; }
+    .about-facts > div:nth-child(n+3) { border-bottom: 0; }
+  }
+
   .split:hover .split-media img {
     transform: scale(1.02);
   }
